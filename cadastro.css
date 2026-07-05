@@ -1,0 +1,214 @@
+*{
+    font-family: 'Josefin Sans',sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 100vh;
+    background-image: url(richard-horvath-cPccYbPrF-A-unsplash.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.telacadastro{
+    width: 100%;
+    max-width: 1100px;
+    height: auto;
+    min-height: 70vh;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0px 12px 40px rgba(0, 0, 0, 0.7);
+}
+
+.blocotexto{
+    width: 55%;
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    align-items: start;
+    justify-content: space-evenly;
+    color: white;
+}
+
+.blococadastro{
+    display: flex;
+    flex-direction: column;
+    width: 45%;
+    background-color: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    text-align: center;
+    align-items: center;
+    justify-content: space-evenly;
+    padding-top: 4vh;
+    padding-bottom: 4vh;
+}
+
+.inputcadastro{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.campoinput{
+    width: 100%;
+    max-width: 280px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    font-size: 0.9em;
+    text-align: left;
+}
+
+input:focus{
+    outline: none;
+}
+
+input:focus-visible{
+    border: 3px solid rgb(1, 35, 80);
+}
+
+input{
+    width: 100%;
+    padding: 18px;
+    min-width: 400px;
+    border-radius: 25px;
+    margin-bottom: 12px;
+    background-color: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    text-align: center;
+    border: none;
+}
+
+h1{
+    color: black;
+    font-weight: 350;
+    letter-spacing: 0.2em;
+    font-size: 2.3em;
+}
+
+.texto1{
+    margin-left: 3vw;
+}
+
+.titulo1{
+    font-size: 3em;
+    font-weight: bold;
+    margin-bottom: 1.6vh;
+    color: white;
+    letter-spacing: 0;
+    font-size: 2.8em;
+}
+
+.login{
+    margin-left: 3.5vw;
+    text-align: center;
+}
+
+button{
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    max-width: 300px;
+    padding: 18px;
+    border-radius: 25px;
+    background-color: rgba(1, 35, 80);
+    color: white;
+    font-weight: bold;
+    letter-spacing: 0.2em;
+    transition: transform 0.2s ease-in-out;
+}
+
+button:hover{
+    transform: scale(1.1);
+    box-shadow:0 0 1vw rgb(0, 111, 255);
+}
+
+#btntelalogin{
+    margin-top: 1vh;
+    min-width: 250px;
+}
+
+.subtexto1{
+    margin-left: 0.5vw;
+}
+
+@media (max-width: 768px){
+    .telacadastro{
+        flex-direction: column;
+        width: 90vw;
+        height: auto;
+    }
+
+    .blococadastro, .blocotexto{
+        width: 100%;
+        padding: 40px 20px;
+        align-items: center;
+        text-align: center;
+    }
+
+    .texto1, .login{
+        margin-left: 0;
+    }
+    
+    h1{
+    letter-spacing: 0.1em;
+    font-size: 2rem; 
+    margin-bottom: 1vh;
+    }
+
+    .titulo1{
+        font-size: 2.3rem;
+        margin-bottom: 1vh;
+    }
+
+    p{
+        font-size: 0.8rem;
+    }
+
+    .login p{
+        margin-top: 1.2vh;
+    }
+
+    button{
+        padding: 12px;
+        max-width: 200px;
+    }
+
+    input{
+        padding: 10px;
+        min-width: 280px;
+    }
+
+    label{
+        font-size: 0.7rem;
+    }
+
+    #btncadastrar{
+        margin-top: 1vh;
+    }
+}

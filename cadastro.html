@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="cadastro.css">
+</head>
+<body>
+    <div class="container">
+        <div class="telacadastro">
+            <div class="blocotexto">
+                <div class="texto1">
+                    <h1 class="titulo1">QUE BOM TER<br>VOCÊ POR AQUI!</h1>
+                    <P class="subtexto1">A NOSSA EMPRESA ESTÁ ANSIOSA PARA<br>RECEBER VOCÊ EM NOSSO SITE.<br>CADASTRE-SE E APROVEITE TUDO<br>O QUE VOCE SEMPRE SONHOU!</P>
+                </div>
+                <div class="login">
+                    <p>JÁ POSSUI UMA CONTA?</p>
+                    <form action="login.html">
+                        <button type="submit" id="btntelalogin">LOGIN</button>
+                    </form>
+                </div>
+            </div>
+            <div class="blococadastro">
+                <h1>CADASTRE-SE</h1>
+                <div class="inputcadastro">
+                    <div class="campoinput">
+                        <label for="nome">NOME</label>
+                        <input type="text" id="nome" placeholder="DIGITE SEU NOME">
+                    </div>
+                    <div class="campoinput">
+                        <label for="email">E-MAIL</label>
+                        <input type="email" id="email" placeholder="DIGITE SEU E-MAIL">
+                    </div>
+                    <div class="campoinput">
+                        <label for="senha">SENHA</label>
+                        <input type="password" id="senha" placeholder="DIGITE SUA SENHA">
+                    </div>
+                    <div class="campoinput">
+                        <label for="confsenha">CONFIRME A SENHA</label>
+                        <input type="password" id="confsenha" placeholder="DIGETE NOVAMENTE A SUA SENHA">
+                    </div>
+                </div>
+                <button type="button" id="btncadastrar">CADASTRAR</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
